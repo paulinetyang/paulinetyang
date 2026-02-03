@@ -10,7 +10,7 @@
 
 ⚡ Fun fact: I enjoy pastel colors 
 
-📫 How to reach me: pauline.ts.yang@gmail.com
+📫 How to reach me: n/a
 
 <!--
 **paulinetyang/paulinetyang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
